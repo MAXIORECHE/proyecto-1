@@ -1,0 +1,36 @@
+[
+    {
+        "servicio": "Firewall Principal",
+        "puerto": 443,
+        "mitigado": true,
+        "analista": "Maximiliano"
+    },
+
+    {
+        "servicio": "Servidor Web",
+        "puerto": 80,
+        "mitigado": false,
+        "analista": null
+    },
+
+    {
+        "servicio": "Base de Datos",
+        "puerto": 3306,
+        "mitigado": false,
+        "analista": "Candela"
+    },
+
+    {
+        "servicio": "SSH Remoto",
+        "puerto": 22,
+        "mitigado": true,
+        "analista": "Emilia"
+    },
+
+    {
+        "servicio": "DNS Interno",
+        "puerto": 53,
+        "mitigado": false,
+        "analista": null
+    }
+]

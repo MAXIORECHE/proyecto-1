@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CyberSOC Portal Analyzer</title>
+
+    <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+    <header>
+        <h1>CyberSOC Portal Analyzer</h1>
+    </header>
+
+    <nav>
+        <button id="cargarBtn">Cargar Incidentes</button>
+    </nav>
+
+    <main>
+
+        <section id="contenedor-incidentes">
+
+        </section>
+
+        <section>
+            <h2>Registrar Incidente</h2>
+
+            <form action="procesar.php" method="POST">
+
+                <input type="text" name="titulo" placeholder="Título del incidente">
+
+                <textarea name="descripcion" placeholder="Descripción"></textarea>
+
+                <button type="submit">Enviar</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
